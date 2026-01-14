@@ -1,0 +1,73 @@
+<mjml>
+    <mj-body>
+    <!-- Company Header -->
+        <mj-section background-color="#f0f0f0">
+            <mj-column>
+                <mj-text align="center" font-size="30px" font-style="italick" color="green">
+                    My Company
+                </mj-text>
+            </mj-column>
+        </mj-section>
+
+    <!-- Hero Section -->
+    <mj-section background-url="https://1.bp.blogspot.com/-TPrfhxbYpDY/Uh3Refzk02I/AAAAAAAALw8/5sUJ0UUGYuw/s1600/New+York+in+The+1960's+-+70's+(2).jpg" background-size="cover" background-repeat="no-repeat">
+        <mj-column width="600px">
+            <mj-text align="center" padding-top="40px" padding-bottom="40px" font-size="40px" color='#fff' font-family="Helvetica Neue">
+                Slogan Here
+            </mj-text>
+
+            <mj-button border-radius="6px" background-color="#f63a4d" href="#">
+                Promotions
+            </mj-button>
+        </mj-column>
+    </mj-section>
+
+    <!-- Intro -->
+    <mj-section background-color="#fafafa">
+        <mj-column width="400px">
+            <mj-text font-size="20px" font-family="Helvetica Neue" font-style="italic" color="#626262">
+                My Awesome Text
+            </mj-text>
+            <mj-text color="#525252" line-height="1.4">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin rutrum enim
+      eget magna efficitur, eu semper augue semper. Aliquam erat volutpat. Cras
+      id dui lectus. Vestibulum sed finibus lectus, sit amet suscipit nibh.
+      Proin nec commodo purus. Sed eget nulla elit. Nulla aliquet mollis
+      faucibus.
+            </mj-text>
+            <mj-button border-radius="6px" background-color="#f45e43" href="#">
+                Learn More
+            </mj-button>
+        </mj-column>
+    </mj-section>
+
+    <!-- Two Column Section -->
+    <mj-section background-color="white">
+        <mj-column>
+            <mj-image src="https://designspell.files.wordpress.com/2012/01/sciolino-paris-bw.jpg" />
+        </mj-column>
+
+        <mj-column>
+            <mj-text font-size="20px" font-style="italic" color="#626262" font-family="Helvetica Neue">
+                Find Amazing Places
+            </mj-text>
+            <mj-text color="#525252" line-height="1.4">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin rutrum enim
+      eget magna efficitur, eu semper augue semper. Aliquam erat volutpat. Cras
+      id dui lectus. Vestibulum sed finibus lectus.
+            </mj-text>
+        </mj-column>
+    </mj-section>
+
+    <!-- Socials -->
+    <mj-section>
+        <mj-column>
+            <mj-social>
+                <mj-social-element name='facebook' />
+                <mj-social-element name='instagram' />
+                <mj-social-element name='x' />
+            </mj-social>
+        </mj-column>
+    </mj-section>
+    </mj-body>
+</mjml>
